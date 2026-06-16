@@ -1,0 +1,22 @@
+{
+  "name": "hang",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "icons": "node scripts/gen-icons.mjs"
+  },
+  "devDependencies": {
+    "@sveltejs/vite-plugin-svelte": "^4.0.0",
+    "sharp": "^0.35.1",
+    "svelte": "^5.0.0",
+    "vite": "^5.4.0",
+    "vite-plugin-pwa": "^1.3.0"
+  },
+  "dependencies": {
+    "svelte-dnd-action": "^0.9.70"
+  }
+}

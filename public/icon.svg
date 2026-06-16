@@ -1,0 +1,21 @@
+<svg width="512" height="512" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+  <rect width="512" height="512" fill="#0f1115"/>
+  <!-- pull-up bar -->
+  <rect x="96" y="150" width="320" height="26" rx="13" fill="#4ade80"/>
+  <!-- gripping hands -->
+  <rect x="206" y="138" width="34" height="30" rx="12" fill="#4ade80"/>
+  <rect x="272" y="138" width="34" height="30" rx="12" fill="#4ade80"/>
+  <!-- hanging athlete -->
+  <g fill="none" stroke="#e6e8ec" stroke-width="26" stroke-linecap="round" stroke-linejoin="round">
+    <!-- arms -->
+    <path d="M223 168 L238 250"/>
+    <path d="M289 168 L274 250"/>
+    <!-- torso -->
+    <path d="M256 280 L256 356"/>
+    <!-- legs hanging -->
+    <path d="M256 356 L240 430"/>
+    <path d="M256 356 L272 430"/>
+  </g>
+  <!-- head -->
+  <circle cx="256" cy="252" r="30" fill="#e6e8ec"/>
+</svg>
